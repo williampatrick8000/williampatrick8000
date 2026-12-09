@@ -1,0 +1,1020 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Second Chance Furniture by Megan | Hand-Restored Furniture in Ipswich</title>
+  <style>
+    :root {
+      --bg: #faf8f5;
+      --surface: #ffffff;
+      --sage: #4a6354;
+      --sage-dark: #364a3e;
+      --sage-light: #e8efe9;
+      --wood: #8c6239;
+      --hessian: #d8cfc2;
+      --text: #2b2927;
+      --muted: #66615b;
+      --border: #e6e0d6;
+      --heart: #dc2626;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "Georgia", "Times New Roman", serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    h1, h2, h3, .sans, nav, button, input, select, textarea, label {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    }
+
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 1rem 1.5rem;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+    }
+
+    .nav-wrap {
+      max-width: 1120px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .logo {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--sage-dark);
+      letter-spacing: -0.02em;
+    }
+
+    .logo span {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: var(--wood);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.25rem;
+    }
+
+    nav a {
+      color: var(--text);
+      text-decoration: none;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+
+    nav a:hover { color: var(--sage); text-decoration: underline; }
+
+    .shortlist-btn {
+      background: var(--sage-light);
+      color: var(--sage-dark);
+      border: 1px solid var(--sage);
+      padding: 0.45rem 0.9rem;
+      border-radius: 999px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .shortlist-btn:hover { background: var(--sage); color: #ffffff; }
+
+    .hero {
+      background: linear-gradient(135deg, #efeae1 0%, #e4ece6 100%);
+      padding: 4.5rem 1.5rem;
+      text-align: center;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-inner {
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .pill {
+      display: inline-block;
+      background: var(--surface);
+      color: var(--sage-dark);
+      border: 1px solid var(--border);
+      padding: 0.3rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+
+    .hero h1 {
+      font-size: 2.35rem;
+      color: var(--sage-dark);
+      line-height: 1.2;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      color: var(--muted);
+      margin-bottom: 2rem;
+    }
+
+    .btn-group {
+      display: flex;
+      justify-content: center;
+      gap: 0.9rem;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--sage);
+      color: #ffffff;
+      padding: 0.72rem 1.35rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.94rem;
+      border: none;
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+
+    .btn:hover { background: var(--sage-dark); }
+
+    .btn-outline {
+      background: var(--surface);
+      color: var(--sage-dark);
+      border: 1px solid var(--sage);
+    }
+
+    .btn-outline:hover { background: var(--sage-light); }
+
+    .container {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 3.5rem 1.5rem;
+    }
+
+    .section-title {
+      font-size: 1.75rem;
+      color: var(--sage-dark);
+      margin-bottom: 0.4rem;
+    }
+
+    .section-sub {
+      color: var(--muted);
+      margin-bottom: 1.75rem;
+      font-size: 1rem;
+    }
+
+    /* Filter Bar */
+    .filter-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      margin-bottom: 1.8rem;
+      background: var(--surface);
+      padding: 1rem 1.25rem;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .filter-pill {
+      padding: 0.45rem 0.95rem;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .filter-pill.active {
+      background: var(--sage);
+      color: #ffffff;
+      border-color: var(--sage);
+    }
+
+    .search-input {
+      padding: 0.5rem 0.85rem;
+      border: 1px solid #d4cdc2;
+      border-radius: 6px;
+      font-size: 0.9rem;
+      min-width: 240px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 1.6rem;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+      position: relative;
+    }
+
+    .img-wrap {
+      position: relative;
+      height: 235px;
+      background: #ece6dc;
+      overflow: hidden;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover .img-wrap img {
+      transform: scale(1.04);
+    }
+
+    .status-badge {
+      position: absolute;
+      top: 0.75rem;
+      left: 0.75rem;
+      background: rgba(255, 255, 255, 0.94);
+      color: var(--sage-dark);
+      font-size: 0.75rem;
+      font-weight: 700;
+      padding: 0.25rem 0.65rem;
+      border-radius: 999px;
+      box-shadow: 0 1px 4px rgba(0,0,0,0.12);
+    }
+
+    .fav-btn {
+      position: absolute;
+      top: 0.7rem;
+      right: 0.7rem;
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.94);
+      border: 1px solid var(--border);
+      cursor: pointer;
+      font-size: 1.05rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--muted);
+      box-shadow: 0 1px 4px rgba(0,0,0,0.12);
+    }
+
+    .fav-btn.saved {
+      color: var(--heart);
+      border-color: #fecaca;
+      background: #fef2f2;
+    }
+
+    .card-body {
+      padding: 1.35rem;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .price-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 0.45rem;
+      gap: 0.5rem;
+    }
+
+    .card h3 {
+      font-size: 1.12rem;
+      color: var(--sage-dark);
+    }
+
+    .price {
+      font-weight: 700;
+      color: var(--wood);
+      font-size: 1.08rem;
+      white-space: nowrap;
+    }
+
+    .dims {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-bottom: 0.8rem;
+      background: var(--bg);
+      padding: 0.45rem 0.65rem;
+      border-radius: 5px;
+    }
+
+    .card p {
+      font-size: 0.92rem;
+      margin-bottom: 1.15rem;
+      flex: 1;
+    }
+
+    /* Interactive Tools Grid */
+    .tools-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1.8rem;
+    }
+
+    .tool-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.65rem;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+    }
+
+    .tool-card h3 {
+      color: var(--sage-dark);
+      font-size: 1.2rem;
+      margin-bottom: 0.4rem;
+    }
+
+    .preview-stage {
+      height: 150px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      margin: 1rem 0;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .preview-top {
+      height: 36px;
+      transition: background 0.25s ease;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: rgba(255,255,255,0.92);
+      text-shadow: 0 1px 2px rgba(0,0,0,0.3);
+    }
+
+    .preview-body {
+      flex: 1;
+      transition: background 0.25s ease;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 1.5rem;
+      padding: 0.75rem;
+    }
+
+    .preview-knob {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.25);
+      transition: background 0.25s ease;
+    }
+
+    .swatch-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      margin-bottom: 0.9rem;
+    }
+
+    .swatch-btn {
+      padding: 0.4rem 0.75rem;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .swatch-btn.active {
+      border-color: var(--sage-dark);
+      background: var(--sage-light);
+    }
+
+    .dot {
+      width: 13px;
+      height: 13px;
+      border-radius: 50%;
+      display: inline-block;
+      border: 1px solid rgba(0,0,0,0.2);
+    }
+
+    .est-result {
+      background: var(--sage-light);
+      border: 1px solid #cbd9ce;
+      border-radius: 8px;
+      padding: 1rem;
+      margin: 1rem 0;
+    }
+
+    .est-price {
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: var(--sage-dark);
+    }
+
+    .info-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.6rem;
+    }
+
+    .info-box h3 {
+      color: var(--sage-dark);
+      margin-bottom: 0.6rem;
+      font-size: 1.1rem;
+    }
+
+    .info-box ul {
+      padding-left: 1.2rem;
+      color: var(--text);
+      font-size: 0.95rem;
+    }
+
+    .info-box li { margin-bottom: 0.45rem; }
+
+    .form-wrap {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 2rem;
+      max-width: 720px;
+    }
+
+    .form-group { margin-bottom: 1.1rem; }
+
+    label {
+      display: block;
+      font-weight: 600;
+      font-size: 0.92rem;
+      margin-bottom: 0.35rem;
+      color: var(--sage-dark);
+    }
+
+    input[type="text"], select, textarea {
+      width: 100%;
+      padding: 0.65rem 0.8rem;
+      border: 1px solid #d4cdc2;
+      border-radius: 6px;
+      font-size: 0.95rem;
+      background: #fff;
+    }
+
+    textarea { min-height: 110px; resize: vertical; }
+
+    /* Modal */
+    .modal-backdrop {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.55);
+      z-index: 200;
+      align-items: center;
+      justify-content: center;
+      padding: 1rem;
+    }
+
+    .modal-backdrop.open { display: flex; }
+
+    .modal-card {
+      background: var(--surface);
+      border-radius: 12px;
+      max-width: 520px;
+      width: 100%;
+      padding: 1.75rem;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    .modal-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 1rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.75rem;
+    }
+
+    .close-btn {
+      background: none;
+      border: none;
+      font-size: 1.4rem;
+      cursor: pointer;
+      color: var(--muted);
+    }
+
+    footer {
+      background: var(--sage-dark);
+      color: #e2e8e4;
+      text-align: center;
+      padding: 2.2rem 1.5rem;
+      font-size: 0.9rem;
+    }
+
+    footer a { color: #ffffff; font-weight: 600; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="nav-wrap">
+      <div class="logo">
+        Second Chance Furniture
+        <span>By Megan • Ipswich, Suffolk</span>
+      </div>
+      <nav>
+        <a href="#pieces">Restored Pieces</a>
+        <a href="#interactive">Finish Studio &amp; Quote</a>
+        <a href="#care">Delivery &amp; Care</a>
+        <a href="#contact">Enquire</a>
+        <button class="shortlist-btn sans" onclick="openShortlistModal()">
+          &#9829; Shortlist (<span id="favCount">0</span>)
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-inner">
+      <div class="pill">Hand-Restored in IP1 • Delivery Within 25 Miles</div>
+      <h1>Giving Outdated Furniture a Beautiful Second Chance</h1>
+      <p>Specialising in transforming solid wood and pre-loved furniture into sought-after, characterful pieces tailored to fit your home.</p>
+      <div class="btn-group">
+        <a href="#pieces" class="btn">Browse Restored Pieces</a>
+        <a href="#interactive" class="btn btn-outline">Try Finish Previewer</a>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <section id="pieces">
+      <h2 class="section-title">Featured Restorations</h2>
+      <p class="section-sub">Every piece is carefully sanded, painted, and waxed for lasting protection—and includes a complimentary pot of touch-up paint.</p>
+
+      <div class="filter-bar">
+        <div class="filter-pills">
+          <button class="filter-pill active sans" onclick="setCategory('all', this)">All Pieces</button>
+          <button class="filter-pill sans" onclick="setCategory('bedroom', this)">Bedroom</button>
+          <button class="filter-pill sans" onclick="setCategory('living', this)">Storage &amp; Living</button>
+          <button class="filter-pill sans" onclick="setCategory('available', this)">Available Now</button>
+        </div>
+        <input type="text" id="searchInput" class="search-input" placeholder="Search finish or item (e.g. Hessian, Pine)..." oninput="renderCatalogue()">
+      </div>
+
+      <div class="grid" id="catalogueGrid"></div>
+    </section>
+
+    <section id="interactive" style="margin-top: 4rem;">
+      <h2 class="section-title">Custom Finish Previewer &amp; Upcycle Estimator</h2>
+      <p class="section-sub">Planning a custom commission on your own furniture? Test colour combinations and get an instant ballpark estimate.</p>
+
+      <div class="tools-grid">
+        <!-- Finish Previewer -->
+        <div class="tool-card">
+          <h3>1. Heritage Finish Previewer</h3>
+          <p class="sans" style="font-size: 0.9rem; color: var(--muted);">Tap colours below to preview a waxed natural wood top paired with painted cabinetry and hardware.</p>
+
+          <div class="preview-stage">
+            <div class="preview-top sans" id="previewTop" style="background: #b88b58;">Sanded &amp; Waxed Natural Pine Top</div>
+            <div class="preview-body" id="previewBody" style="background: #d8cfc2;">
+              <div class="preview-knob" id="previewKnobL" style="background: #b48a3e;"></div>
+              <div class="preview-knob" id="previewKnobR" style="background: #b48a3e;"></div>
+            </div>
+          </div>
+
+          <label>Paint Shade</label>
+          <div class="swatch-row">
+            <button class="swatch-btn active sans" onclick="setPaint('#d8cfc2', 'Rust-Oleum Hessian', this)"><span class="dot" style="background:#d8cfc2;"></span>Hessian</button>
+            <button class="swatch-btn sans" onclick="setPaint('#f3efe6', 'Soft Heritage Cream', this)"><span class="dot" style="background:#f3efe6;"></span>Soft Cream</button>
+            <button class="swatch-btn sans" onclick="setPaint('#7c9082', 'Country Sage Green', this)"><span class="dot" style="background:#7c9082;"></span>Sage Green</button>
+            <button class="swatch-btn sans" onclick="setPaint('#2c3e50', 'Oxford Navy', this)"><span class="dot" style="background:#2c3e50;"></span>Oxford Navy</button>
+          </div>
+
+          <label>Wood Top &amp; Hardware</label>
+          <div class="swatch-row">
+            <button class="swatch-btn active sans" onclick="setWood('#b88b58', 'Waxed Natural Pine', this)"><span class="dot" style="background:#b88b58;"></span>Natural Pine</button>
+            <button class="swatch-btn sans" onclick="setWood('#7c5330', 'Warm Medium Oak', this)"><span class="dot" style="background:#7c5330;"></span>Medium Oak</button>
+            <button class="swatch-btn sans" onclick="setHardware('#b48a3e', 'Brushed Brass', this)"><span class="dot" style="background:#b48a3e;"></span>Brass Knobs</button>
+            <button class="swatch-btn sans" onclick="setHardware('#2b2927', 'Matte Black', this)"><span class="dot" style="background:#2b2927;"></span>Black Knobs</button>
+          </div>
+
+          <button class="btn sans" style="width: 100%; margin-top: 0.4rem;" onclick="applyFinishToEnquiry()">Use This Finish in Enquiry</button>
+        </div>
+
+        <!-- Upcycle Estimator -->
+        <div class="tool-card">
+          <h3>2. Commission Ballpark Estimator</h3>
+          <p class="sans" style="font-size: 0.9rem; color: var(--muted); margin-bottom: 0.9rem;">Get a rough guide price to have Megan restore your own wooden furniture.</p>
+
+          <div class="form-group">
+            <label for="estSize">Furniture Size</label>
+            <select id="estSize" onchange="updateEstimate()">
+              <option value="65">Small Item (Bedside table, stool, small box)</option>
+              <option value="125" selected>Medium Item (Blanket box, console table, small chest)</option>
+              <option value="195">Large Item (Large chest of drawers, sideboard, dresser)</option>
+              <option value="280">Multi-Piece Bedroom Set (Chest + pair of bedsides)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="estPrep">Wood Top &amp; Detailing</label>
+            <select id="estPrep" onchange="updateEstimate()">
+              <option value="0">Full Painted Finish (All over)</option>
+              <option value="25" selected>Sanded &amp; Waxed Natural Wood Top (+£25)</option>
+              <option value="40">Wood Top + Decorative Drawer/Shelf Paper (+£40)</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="estDelivery">Collection &amp; Delivery</label>
+            <select id="estDelivery" onchange="updateEstimate()">
+              <option value="0" selected>Drop-off &amp; Collection at IP1 (Free)</option>
+              <option value="20">Local Ipswich Collection &amp; Return (+£20)</option>
+              <option value="35">Suffolk / Essex within 25 miles (+£35)</option>
+            </select>
+          </div>
+
+          <div class="est-result sans">
+            <div style="font-size: 0.85rem; color: var(--sage-dark); font-weight: 600;">Estimated Guide Price (Includes Touch-Up Paint):</div>
+            <div class="est-price" id="estDisplay">£150 – £175</div>
+          </div>
+
+          <button class="btn sans" style="width: 100%;" onclick="applyEstimateToEnquiry()">Request Exact Quote With Photo</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="care" style="margin-top: 4rem;">
+      <h2 class="section-title">Commissions, Delivery &amp; Care</h2>
+      <p class="section-sub">Everything you need to know about ordering, local delivery around Suffolk &amp; Essex, and caring for waxed wood.</p>
+
+      <div class="grid">
+        <div class="info-box">
+          <h3>Bespoke Commissions</h3>
+          <ul>
+            <li>Send a photo and dimensions of your existing wooden furniture for a tailored quote.</li>
+            <li>Choose from heritage paint colours, sanded natural wood tops, decorative papers, and updated handles.</li>
+            <li>Every finished piece includes a complimentary pot of touch-up paint.</li>
+          </ul>
+        </div>
+
+        <div class="info-box">
+          <h3>Collection &amp; Local Delivery</h3>
+          <ul>
+            <li><strong>Collection:</strong> Free collection from IP1 (Ipswich).</li>
+            <li><strong>Local Delivery:</strong> Available across Suffolk and Essex within 25 miles of Ipswich.</li>
+            <li><strong>Daily Stock Updates:</strong> Follow the <a href="https://www.facebook.com/p/Second-Chance-Furniture-by-Megan-61565739248569/" target="_blank" rel="noopener">Second Chance Furniture Facebook Page</a> for newly finished pieces.</li>
+          </ul>
+        </div>
+
+        <div class="info-box">
+          <h3>Furniture Care Guide</h3>
+          <ul>
+            <li>Dust gently using a soft, lint-free cloth (which may be very slightly damp).</li>
+            <li>Always use coasters and mats on painted and waxed wooden surfaces.</li>
+            <li>Avoid harsh chemical cleaners or abrasive sprays to preserve the wax finish.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top: 4rem;">
+      <h2 class="section-title">Get in Touch with Megan</h2>
+      <p class="section-sub">Ask about current availability, local delivery, or send details for a custom commission quote.</p>
+
+      <div class="form-wrap">
+        <div class="form-group">
+          <label for="custName">Your Name</label>
+          <input type="text" id="custName" placeholder="e.g. Sarah Jenkins">
+        </div>
+        <div class="form-group">
+          <label for="enquiryType">What are you looking for?</label>
+          <select id="enquiryType">
+            <option value="Enquiry about a listed piece">Enquiry about a listed piece</option>
+            <option value="Custom commission quote (own furniture)">Custom commission quote (own furniture)</option>
+            <option value="Delivery quote (within 25 miles of IP1)">Delivery quote (within 25 miles of IP1)</option>
+            <option value="General question">General question</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="itemRef">Piece Name or Commission Details</label>
+          <input type="text" id="itemRef" placeholder="e.g. Solid Pine Blanket Box (£125) or Chest of Drawers Upcycle">
+        </div>
+        <div class="form-group">
+          <label for="message">Message &amp; Postcode (if delivery needed)</label>
+          <textarea id="message" placeholder="Tell Megan what you're interested in, your postcode for delivery, or details of the furniture you'd like restored..."></textarea>
+        </div>
+        <button type="button" class="btn sans" onclick="sendFurnitureEnquiry()">Open Pre-Filled Email to Megan</button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shortlist Modal -->
+  <div class="modal-backdrop" id="shortlistModal">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h3 style="color: var(--sage-dark);">Your Saved Shortlist</h3>
+        <button class="close-btn" onclick="closeShortlistModal()">&times;</button>
+      </div>
+      <div id="shortlistBody" class="sans" style="font-size: 0.94rem; margin-bottom: 1.25rem;"></div>
+      <div style="display: flex; gap: 0.75rem; justify-content: flex-end;">
+        <button class="btn btn-outline sans" onclick="closeShortlistModal()">Keep Browsing</button>
+        <button class="btn sans" id="enquireShortlistBtn" onclick="enquireAllShortlist()">Enquire About Saved Pieces</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p><strong>Second Chance Furniture by Megan</strong> — Ipswich, Suffolk (IP1)</p>
+    <p style="margin-top: 0.45rem;">
+      Follow on <a href="https://www.facebook.com/p/Second-Chance-Furniture-by-Megan-61565739248569/" target="_blank" rel="noopener">Facebook</a> &bull;
+      Email: <a href="mailto:sadlerr1@hotmail.co.uk">sadlerr1@hotmail.co.uk</a>
+    </p>
+  </footer>
+
+  <script>
+    const PIECES = [
+      {
+        id: "bedroom-set",
+        title: "Pine Bedroom Set (3-Piece)",
+        price: "£320",
+        category: "bedroom",
+        available: true,
+        status: "Available • IP1",
+        dims: "Chest: W 84cm × D 39cm × H 109cm | Bedsides (×2): W 46cm × D 39cm × H 64cm",
+        desc: "Six-drawer chest of drawers with a pair of matching three-drawer bedside tables. Painted in Hessian with natural wood tops sanded back and waxed for protection.",
+        img: "https://restoredfurniture.co.uk/cdn/shop/files/20240529_131741.jpg?v=1717066368",
+        alt: "Hand-painted pine chest of drawers with natural waxed wood top"
+      },
+      {
+        id: "blanket-box",
+        title: "Solid Pine Blanket Box",
+        price: "£125",
+        category: "living",
+        available: true,
+        status: "Available • IP1",
+        dims: "Dimensions: W 80cm × D 40cm × H 47cm",
+        desc: "Handmade solid pine storage and blanket box painted in Rust-Oleum Hessian with a natural sanded and waxed pine lid. Includes complimentary touch-up paint pot.",
+        img: "https://canfordframes.co.uk/cdn/shop/files/blanket-box-1.jpg?v=1715000000",
+        alt: "Hand-painted solid pine blanket box with hinged lid"
+      },
+      {
+        id: "cream-bedsides",
+        title: "Pair of Solid Pine Bedsides",
+        price: "Enquire",
+        category: "bedroom",
+        available: true,
+        status: "Available • IP1",
+        dims: "Matching Pair • Open Shelf & Single Drawer",
+        desc: "Finished in a warm soft cream with decorative sage paper detailing on the open shelf and classic brass hardware.",
+        img: "https://www.thefurnituremarket.co.uk/media/catalog/product/c/o/cotswold-cream-painted-3-drawer-bedside.jpg",
+        alt: "Cream painted solid pine bedside cabinet with brass handles"
+      },
+      {
+        id: "sage-sideboard",
+        title: "Sage & Natural Oak Sideboard",
+        price: "Commission Example",
+        category: "living",
+        available: false,
+        status: "Commission Style",
+        dims: "Custom Sizes Available • Heritage Sage & Waxed Oak",
+        desc: "Example of a custom sideboard transformation: cabinet body finished in country sage green with a stripped, sanded, and waxed natural oak top.",
+        img: "https://fossewayfurniture.co.uk/cdn/shop/files/sage-green-sideboard.jpg?v=1710000000",
+        alt: "Sage green painted wooden sideboard with natural oak top"
+      }
+    ];
+
+    // Fallback SVG data URIs if any external image is blocked offline
+    const FALLBACK_SVGS = {
+      "bedroom-set": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='600' height='400'><rect width='600' height='400' fill='%23d8cfc2'/><rect width='600' height='80' fill='%23b88b58'/><text x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-size='22' font-weight='bold' fill='%23364a3e'>Hessian %26 Waxed Pine Bedroom Set</text></svg>",
+      "blanket-box": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='600' height='400'><rect width='600' height='400' fill='%23dfd7ca'/><rect width='600' height='90' fill='%23c49a6c'/><text x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-size='22' font-weight='bold' fill='%23364a3e'>Solid Pine Blanket Box</text></svg>",
+      "cream-bedsides": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='600' height='400'><rect width='600' height='400' fill='%23f5f1e8'/><rect y='280' width='600' height='120' fill='%23c5d1c6'/><text x='50%25' y='45%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-size='22' font-weight='bold' fill='%23364a3e'>Soft Cream %26 Sage Bedsides</text></svg>",
+      "sage-sideboard": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='600' height='400'><rect width='600' height='400' fill='%237c9082'/><rect width='600' height='80' fill='%238c6239'/><text x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-size='22' font-weight='bold' fill='%23ffffff'>Sage %26 Natural Oak Sideboard</text></svg>"
+    };
+
+    let currentCategory = "all";
+    let savedIds = new Set(JSON.parse(localStorage.getItem("scf_shortlist") || "[]"));
+
+    let chosenPaint = "Rust-Oleum Hessian";
+    let chosenWood = "Waxed Natural Pine";
+    let chosenHardware = "Brushed Brass";
+
+    function setCategory(cat, btn) {
+      currentCategory = cat;
+      document.querySelectorAll(".filter-pill").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      renderCatalogue();
+    }
+
+    function toggleSave(id) {
+      if (savedIds.has(id)) {
+        savedIds.delete(id);
+      } else {
+        savedIds.add(id);
+      }
+      localStorage.setItem("scf_shortlist", JSON.stringify([...savedIds]));
+      document.getElementById("favCount").textContent = savedIds.size;
+      renderCatalogue();
+    }
+
+    function renderCatalogue() {
+      const grid = document.getElementById("catalogueGrid");
+      const query = document.getElementById("searchInput").value.trim().toLowerCase();
+
+      const filtered = PIECES.filter(p => {
+        if (currentCategory === "bedroom" && p.category !== "bedroom") return false;
+        if (currentCategory === "living" && p.category !== "living") return false;
+        if (currentCategory === "available" && !p.available) return false;
+        if (query && !(p.title.toLowerCase().includes(query) || p.desc.toLowerCase().includes(query))) return false;
+        return true;
+      });
+
+      if (!filtered.length) {
+        grid.innerHTML = `<p class="sans" style="color: var(--muted); grid-column: 1/-1;">No matching pieces found. Try clearing your filter or requesting a custom commission below!</p>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(p => {
+        const isSaved = savedIds.has(p.id);
+        return `
+          <div class="card">
+            <div class="img-wrap">
+              <img src="${p.img}" alt="${p.alt}" onerror="this.onerror=null; this.src='${FALLBACK_SVGS[p.id]}';">
+              <span class="status-badge sans">${p.status}</span>
+              <button class="fav-btn ${isSaved ? 'saved' : ''}" title="Save to shortlist" onclick="toggleSave('${p.id}')">
+                ${isSaved ? '&#9829;' : '&#9825;'}
+              </button>
+            </div>
+            <div class="card-body">
+              <div class="price-row">
+                <h3>${p.title}</h3>
+                <span class="price sans">${p.price}</span>
+              </div>
+              <div class="dims sans">${p.dims}</div>
+              <p>${p.desc}</p>
+              <button class="btn sans" onclick="enquirePiece('${p.title} (${p.price})')">Enquire About This Piece</button>
+            </div>
+          </div>
+        `;
+      }).join("");
+    }
+
+    function setPaint(hex, name, btn) {
+      chosenPaint = name;
+      document.getElementById("previewBody").style.background = hex;
+      btn.parentElement.querySelectorAll(".swatch-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+    }
+
+    function setWood(hex, name, btn) {
+      chosenWood = name;
+      const topEl = document.getElementById("previewTop");
+      topEl.style.background = hex;
+      topEl.textContent = "Sanded & " + name + " Top";
+      btn.parentElement.querySelectorAll(".swatch-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+    }
+
+    function setHardware(hex, name, btn) {
+      chosenHardware = name;
+      document.getElementById("previewKnobL").style.background = hex;
+      document.getElementById("previewKnobR").style.background = hex;
+      btn.parentElement.querySelectorAll(".swatch-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+    }
+
+    function applyFinishToEnquiry() {
+      document.getElementById("enquiryType").value = "Custom commission quote (own furniture)";
+      document.getElementById("itemRef").value = `Custom Finish: ${chosenPaint} + ${chosenWood} Top + ${chosenHardware}`;
+      document.getElementById("contact").scrollIntoView({ behavior: "smooth" });
+    }
+
+    function updateEstimate() {
+      const base = parseInt(document.getElementById("estSize").value, 10);
+      const prep = parseInt(document.getElementById("estPrep").value, 10);
+      const del = parseInt(document.getElementById("estDelivery").value, 10);
+      const low = base + prep + del;
+      const high = low + 25;
+      document.getElementById("estDisplay").textContent = `£${low} – £${high}`;
+    }
+
+    function applyEstimateToEnquiry() {
+      const sizeText = document.getElementById("estSize").selectedOptions[0].text;
+      const prepText = document.getElementById("estPrep").selectedOptions[0].text;
+      const est = document.getElementById("estDisplay").textContent;
+      document.getElementById("enquiryType").value = "Custom commission quote (own furniture)";
+      document.getElementById("itemRef").value = `Commission Quote (${est})`;
+      document.getElementById("message").value = `Hi Megan,
+
+I used the online estimator for a custom restoration:
+- Size: ${sizeText}
+- Finish: ${prepText}
+- Guide Estimate: ${est}
+
+I will attach photos of my piece in this email.`;
+      document.getElementById("contact").scrollIntoView({ behavior: "smooth" });
+    }
+
+    function openShortlistModal() {
+      const body = document.getElementById("shortlistBody");
+      const btn = document.getElementById("enquireShortlistBtn");
+      const items = PIECES.filter(p => savedIds.has(p.id));
+      if (!items.length) {
+        body.innerHTML = "<p style='color: var(--muted);'>You haven't saved any pieces yet. Tap the heart icon on any furniture card to build a shortlist.</p>";
+        btn.style.display = "none";
+      } else {
+        body.innerHTML = "<ul style='padding-left:1.2rem;'>" + items.map(i => `<li style='margin-bottom:0.4rem;'><strong>${i.title}</strong> (${i.price})</li>`).join("") + "</ul>";
+        btn.style.display = "inline-block";
+      }
+      document.getElementById("shortlistModal").classList.add("open");
+    }
+
+    function closeShortlistModal() {
+      document.getElementById("shortlistModal").classList.remove("open");
+    }
+
+    function enquireAllShortlist() {
+      const items = PIECES.filter(p => savedIds.has(p.id)).map(i => `${i.title} (${i.price})`);
+      closeShortlistModal();
+      enquirePiece(items.join(", "));
+    }
+
+    function enquirePiece(pieceName) {
+      document.getElementById("enquiryType").value = "Enquiry about a listed piece";
+      document.getElementById("itemRef").value = pieceName;
+      document.getElementById("contact").scrollIntoView({ behavior: "smooth" });
+    }
+
+    function sendFurnitureEnquiry() {
+      const email = "sadlerr1@hotmail.co.uk";
+      const name = document.getElementById("custName").value.trim() || "Customer";
+      const type = document.getElementById("enquiryType").value;
+      const item = document.getElementById("itemRef").value.trim();
+      const msg = document.getElementById("message").value.trim();
+
+      const subject = encodeURIComponent(`Second Chance Furniture: ${type}${item ? " - " + item : ""}`);
+      const body = encodeURIComponent(
+        `Hi Megan,
+
+Name: ${name}
+Enquiry Type: ${type}
+Piece / Project: ${item || "N/A"}
+
+Details:
+${msg}
+
+Thanks,
+${name}`
+      );
+
+      window.location.href = `mailto:${email}?subject=${subject}&body=${body}`;
+    }
+
+    document.getElementById("favCount").textContent = savedIds.size;
+    renderCatalogue();
+  </script>
+
+</body>
+</html>
