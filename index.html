@@ -3,40 +3,45 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Castle Hill Ward | Ipswich Community & Councillor Updates</title>
+  <title>Second Chance Furniture by Megan | Hand-Restored Furniture in Ipswich</title>
   <style>
     :root {
-      --primary: #0f2942;
-      --accent: #0284c7;
-      --accent-hover: #0369a1;
-      --bg: #f8fafc;
-      --card: #ffffff;
-      --text: #1e293b;
-      --muted: #64748b;
-      --border: #e2e8f0;
+      --bg: #faf8f5;
+      --surface: #ffffff;
+      --sage: #4a6354;
+      --sage-dark: #364a3e;
+      --sage-light: #e8efe9;
+      --wood: #8c6239;
+      --hessian: #d8cfc2;
+      --text: #2b2927;
+      --muted: #66615b;
+      --border: #e6e0d6;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
 
     body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-family: "Georgia", "Times New Roman", serif;
       background-color: var(--bg);
       color: var(--text);
-      line-height: 1.6;
+      line-height: 1.65;
+    }
+
+    h1, h2, h3, .sans, nav, button, input, select, textarea, label {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
     }
 
     header {
-      background: var(--primary);
-      color: #ffffff;
-      padding: 1.25rem 1.5rem;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 1.1rem 1.5rem;
       position: sticky;
       top: 0;
       z-index: 100;
-      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
     }
 
-    .nav-container {
-      max-width: 1000px;
+    .nav-wrap {
+      max-width: 1060px;
       margin: 0 auto;
       display: flex;
       justify-content: space-between;
@@ -45,131 +50,215 @@
       gap: 1rem;
     }
 
-    .brand {
-      font-size: 1.2rem;
+    .logo {
+      font-size: 1.25rem;
       font-weight: 700;
+      color: var(--sage-dark);
       letter-spacing: -0.02em;
     }
 
-    .brand span { color: #38bdf8; }
+    .logo span {
+      display: block;
+      font-size: 0.78rem;
+      font-weight: 500;
+      color: var(--wood);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
 
     nav a {
-      color: #e2e8f0;
+      color: var(--text);
       text-decoration: none;
       margin-left: 1.25rem;
-      font-size: 0.95rem;
+      font-size: 0.92rem;
       font-weight: 500;
     }
 
-    nav a:hover { color: #ffffff; text-decoration: underline; }
+    nav a:hover { color: var(--sage); text-decoration: underline; }
 
     .hero {
-      background: linear-gradient(135deg, #0f2942 0%, #1e3a5f 100%);
-      color: #ffffff;
-      padding: 4rem 1.5rem;
+      background: linear-gradient(135deg, #efeae1 0%, #e4ece6 100%);
+      padding: 4.5rem 1.5rem;
       text-align: center;
+      border-bottom: 1px solid var(--border);
     }
 
     .hero-inner {
-      max-width: 760px;
+      max-width: 740px;
       margin: 0 auto;
     }
 
-    .hero h1 {
-      font-size: 2.25rem;
+    .pill {
+      display: inline-block;
+      background: var(--surface);
+      color: var(--sage-dark);
+      border: 1px solid var(--border);
+      padding: 0.3rem 0.85rem;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
       margin-bottom: 1rem;
+    }
+
+    .hero h1 {
+      font-size: 2.35rem;
+      color: var(--sage-dark);
       line-height: 1.2;
+      margin-bottom: 1rem;
     }
 
     .hero p {
       font-size: 1.1rem;
-      color: #cbd5e1;
-      margin-bottom: 1.75rem;
+      color: var(--muted);
+      margin-bottom: 2rem;
+    }
+
+    .btn-group {
+      display: flex;
+      justify-content: center;
+      gap: 0.9rem;
+      flex-wrap: wrap;
     }
 
     .btn {
       display: inline-block;
-      background: var(--accent);
+      background: var(--sage);
       color: #ffffff;
-      padding: 0.75rem 1.5rem;
+      padding: 0.75rem 1.4rem;
       border-radius: 6px;
       text-decoration: none;
       font-weight: 600;
+      font-size: 0.95rem;
       border: none;
       cursor: pointer;
-      font-size: 1rem;
     }
 
-    .btn:hover { background: var(--accent-hover); }
+    .btn:hover { background: var(--sage-dark); }
+
+    .btn-outline {
+      background: var(--surface);
+      color: var(--sage-dark);
+      border: 1px solid var(--sage);
+    }
+
+    .btn-outline:hover { background: var(--sage-light); }
 
     .container {
-      max-width: 1000px;
+      max-width: 1060px;
       margin: 0 auto;
-      padding: 3rem 1.5rem;
+      padding: 3.5rem 1.5rem;
     }
 
-    h2 {
-      font-size: 1.65rem;
-      color: var(--primary);
-      margin-bottom: 0.5rem;
+    .section-title {
+      font-size: 1.7rem;
+      color: var(--sage-dark);
+      margin-bottom: 0.4rem;
     }
 
     .section-sub {
       color: var(--muted);
       margin-bottom: 2rem;
+      font-size: 1rem;
     }
 
     .grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-      gap: 1.5rem;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 1.6rem;
     }
 
     .card {
-      background: var(--card);
+      background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 10px;
-      padding: 1.5rem;
-      box-shadow: 0 1px 3px rgba(0,0,0,0.04);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.03);
+    }
+
+    .swatch-banner {
+      height: 140px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 600;
+      font-size: 0.9rem;
+      letter-spacing: 0.03em;
+      color: var(--text);
+      border-bottom: 1px solid var(--border);
+      text-align: center;
+      padding: 1rem;
+    }
+
+    .swatch-hessian { background: linear-gradient(180deg, #c49a6c 0%, #c49a6c 26%, #dfd7ca 26%, #dfd7ca 100%); }
+    .swatch-cream { background: linear-gradient(180deg, #f5f1e8 0%, #f5f1e8 72%, #c5d1c6 72%, #c5d1c6 100%); }
+    .swatch-oak { background: linear-gradient(180deg, #b88b58 0%, #b88b58 30%, #6f8276 30%, #6f8276 100%); color: #fff; }
+
+    .card-body {
+      padding: 1.4rem;
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .price-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 0.5rem;
+      gap: 0.5rem;
     }
 
     .card h3 {
-      color: var(--primary);
-      margin-bottom: 0.6rem;
       font-size: 1.15rem;
+      color: var(--sage-dark);
+    }
+
+    .price {
+      font-weight: 700;
+      color: var(--wood);
+      font-size: 1.1rem;
+    }
+
+    .dims {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-bottom: 0.85rem;
+      background: var(--bg);
+      padding: 0.45rem 0.65rem;
+      border-radius: 5px;
     }
 
     .card p {
+      font-size: 0.94rem;
+      margin-bottom: 1.2rem;
+      flex: 1;
+    }
+
+    .info-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1.6rem;
+    }
+
+    .info-box h3 {
+      color: var(--sage-dark);
+      margin-bottom: 0.6rem;
+      font-size: 1.1rem;
+    }
+
+    .info-box ul {
+      padding-left: 1.2rem;
       color: var(--text);
       font-size: 0.95rem;
     }
 
-    .tag {
-      display: inline-block;
-      background: #e0f2fe;
-      color: #0369a1;
-      font-size: 0.78rem;
-      font-weight: 700;
-      padding: 0.2rem 0.6rem;
-      border-radius: 999px;
-      margin-bottom: 0.75rem;
-      text-transform: uppercase;
-    }
+    .info-box li { margin-bottom: 0.45rem; }
 
-    .update-item {
-      border-left: 4px solid var(--accent);
-      padding-left: 1rem;
-      margin-bottom: 1.5rem;
-    }
-
-    .update-date {
-      font-size: 0.85rem;
-      color: var(--muted);
-      font-weight: 600;
-    }
-
-    .form-box {
-      background: var(--card);
+    .form-wrap {
+      background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 10px;
       padding: 2rem;
@@ -181,147 +270,106 @@
     label {
       display: block;
       font-weight: 600;
+      font-size: 0.92rem;
       margin-bottom: 0.35rem;
-      font-size: 0.95rem;
+      color: var(--sage-dark);
     }
 
     input, select, textarea {
       width: 100%;
       padding: 0.65rem 0.8rem;
-      border: 1px solid #cbd5e1;
+      border: 1px solid #d4cdc2;
       border-radius: 6px;
       font-size: 0.95rem;
-      font-family: inherit;
+      background: #fff;
     }
 
     textarea { min-height: 110px; resize: vertical; }
 
     footer {
-      background: #0f172a;
-      color: #94a3b8;
+      background: var(--sage-dark);
+      color: #e2e8e4;
       text-align: center;
-      padding: 2rem 1.5rem;
+      padding: 2.2rem 1.5rem;
       font-size: 0.9rem;
-      margin-top: 2rem;
     }
 
-    footer strong { color: #f8fafc; }
+    footer a { color: #ffffff; font-weight: 600; }
   </style>
 </head>
 <body>
 
   <header>
-    <div class="nav-container">
-      <div class="brand">Castle Hill <span>Ipswich</span></div>
+    <div class="nav-wrap">
+      <div class="logo">
+        Second Chance Furniture
+        <span>By Megan • Ipswich, Suffolk</span>
+      </div>
       <nav>
-        <a href="#priorities">Priorities</a>
-        <a href="#updates">Latest Updates</a>
-        <a href="#report">Report an Issue</a>
+        <a href="#pieces">Featured Pieces</a>
+        <a href="#commissions">Commissions & Care</a>
+        <a href="#contact">Enquire</a>
       </nav>
     </div>
   </header>
 
   <section class="hero">
     <div class="hero-inner">
-      <h1>Standing Up for Castle Hill & North West Ipswich</h1>
-      <p>Local updates, casework support, and action on roads, GP capacity, and value for taxpayers across Castle Hill Ward.</p>
-      <a href="#report" class="btn">Raise a Local Issue</a>
+      <div class="pill">Hand-Restored in IP1 • Delivery Within 25 Miles</div>
+      <h1>Giving Outdated Furniture a Beautiful Second Chance</h1>
+      <p>Specialising in transforming solid wood and pre-loved furniture into sought-after, characterful pieces tailored to fit your home.</p>
+      <div class="btn-group">
+        <a href="#pieces" class="btn">Browse Restored Pieces</a>
+        <a href="#contact" class="btn btn-outline">Request a Commission</a>
+      </div>
     </div>
   </section>
 
   <main class="container">
-    <section id="priorities">
-      <h2>Local Priorities</h2>
-      <p class="section-sub">Key issues affecting residents across Castle Hill, Henley Road, Valley Road, and Dales Road.</p>
+    <section id="pieces">
+      <h2 class="section-title">Featured Restorations</h2>
+      <p class="section-sub">Every piece is carefully sanded, painted, and waxed for lasting protection—and includes a small pot of touch-up paint.</p>
+
       <div class="grid">
         <div class="card">
-          <span class="tag">Roads & Planning</span>
-          <h3>Infrastructure Before Overdevelopment</h3>
-          <p>Opposing attempts to delay vital junction upgrades on Valley Road and Henley Road, protecting residential streets from rat-running, and demanding real solutions for the A14 and Orwell Bridge.</p>
+          <div class="swatch-banner swatch-hessian">Hessian &amp; Natural Waxed Pine</div>
+          <div class="card-body">
+            <div class="price-row">
+              <h3>Pine Bedroom Set (3-Piece)</h3>
+              <span class="price">£320</span>
+            </div>
+            <div class="dims sans">Chest: W 84cm × D 39cm × H 109cm<br>Bedsides (×2): W 46cm × D 39cm × H 64cm</div>
+            <p>Six-drawer chest of drawers with a pair of matching three-drawer bedside tables. Painted in Hessian with natural wood tops sanded back and waxed for protection.</p>
+            <button class="btn sans" onclick="enquirePiece('Pine Bedroom Set (£320)')">Enquire About This Set</button>
+          </div>
         </div>
+
         <div class="card">
-          <span class="tag">Local Healthcare</span>
-          <h3>GP Access in North West Ipswich</h3>
-          <p>Pressing health commissioners and planning authorities to deliver guaranteed GP surgery capacity rather than adding thousands of homes onto overstretched local practices.</p>
+          <div class="swatch-banner swatch-hessian">Solid Pine • Hand-Finished</div>
+          <div class="card-body">
+            <div class="price-row">
+              <h3>Solid Pine Blanket Box</h3>
+              <span class="price">£125</span>
+            </div>
+            <div class="dims sans">Dimensions: W 80cm × D 40cm × H 47cm</div>
+            <p>Handmade solid pine storage and blanket box painted in Rust-Oleum Hessian with a natural sanded and waxed pine lid. Includes touch-up paint pot.</p>
+            <button class="btn sans" onclick="enquirePiece('Solid Pine Blanket Box (£125)')">Enquire About This Piece</button>
+          </div>
         </div>
+
         <div class="card">
-          <span class="tag">Council Spending</span>
-          <h3>Value for Local Taxpayers</h3>
-          <p>Scrutinising council budgets and community grants to ensure every pound of public money delivers measurable frontline results for Ipswich residents.</p>
+          <div class="swatch-banner swatch-cream">Soft Cream, Sage &amp; Brass</div>
+          <div class="card-body">
+            <div class="price-row">
+              <h3>Pair of Solid Pine Bedsides</h3>
+              <span class="price">Enquire</span>
+            </div>
+            <div class="dims sans">Matching Pair • Open Shelf &amp; Drawer</div>
+            <p>Finished in a warm soft cream with decorative sage paper detailing on the open shelf and classic brass hardware.</p>
+            <button class="btn sans" onclick="enquirePiece('Pair of Soft Cream & Sage Bedsides')">Enquire About This Pair</button>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="updates" style="margin-top: 3.5rem;">
-      <h2>Recent Ward Updates</h2>
-      <p class="section-sub">Latest local action and planning scrutiny.</p>
-      <div class="card">
-        <div class="update-item">
-          <div class="update-date">December 2026</div>
-          <h3>Henley Gate & Valley Road Signal Linking (IP/26/00829/VC)</h3>
-          <p>Raising strong objections to proposals to delay mandatory traffic light coordination and pedestrian crossings from 299 homes to 649 homes along the congested A1214 corridor.</p>
-        </div>
-        <div class="update-item" style="margin-bottom: 0;">
-          <div class="update-date">December 2026</div>
-          <h3>Henley Road Sightline Safety</h3>
-          <p>Working with residents and Suffolk Highways to address obscured road visibility and overgrown verges near Henley House Care Home on Henley Road.</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="report" style="margin-top: 3.5rem;">
-      <h2>Get in Touch or Report a Ward Issue</h2>
-      <p class="section-sub">Need help with an Ipswich Borough Council issue, planning concern, or street hazard? Prepare an email directly below.</p>
-      <div class="form-box">
-        <div class="form-group">
-          <label for="residentName">Your Name</label>
-          <input type="text" id="residentName" placeholder="e.g. Jane Smith">
-        </div>
-        <div class="form-group">
-          <label for="street">Street / Postcode in Castle Hill</label>
-          <input type="text" id="street" placeholder="e.g. Dales Road, IP1">
-        </div>
-        <div class="form-group">
-          <label for="topic">Topic</label>
-          <select id="topic">
-            <option value="Roads, Traffic & Parking">Roads, Traffic & Parking</option>
-            <option value="Planning & New Housing">Planning & New Housing</option>
-            <option value="GP & Local Services">GP & Local Services</option>
-            <option value="Bins, Parks & Street Maintenance">Bins, Parks & Street Maintenance</option>
-            <option value="Other Ward Casework">Other Ward Casework</option>
-          </select>
-        </div>
-        <div class="form-group">
-          <label for="details">How can I help?</label>
-          <textarea id="details" placeholder="Describe the issue or question..."></textarea>
-        </div>
-        <button type="button" class="btn" onclick="openEmailDraft()">Open Pre-Filled Email</button>
-      </div>
-    </section>
-  </main>
-
-  <footer>
-    <p><strong>Councillor William Patrick</strong> — Castle Hill Ward, Ipswich Borough Council</p>
-    <p style="margin-top: 0.4rem;">Hosted on GitHub Pages | Replace placeholder email address in index.html before publishing.</p>
-  </footer>
-
-  <script>
-    function openEmailDraft() {
-      // Replace this with your official councillor email address
-      const councillorEmail = "william.patrick@ipswich.gov.uk";
-      const name = document.getElementById("residentName").value.trim() || "Local Resident";
-      const street = document.getElementById("street").value.trim() || "Castle Hill Ward";
-      const topic = document.getElementById("topic").value;
-      const details = document.getElementById("details").value.trim();
-
-      const subject = encodeURIComponent(`Castle Hill Ward Enquiry: ${topic} (${street})`);
-      const body = encodeURIComponent(
-        `Dear Councillor Patrick,\n\nName: ${name}\nLocation: ${street}\nTopic: ${topic}\n\nDetails:\n${details}\n\nBest regards,\n${name}`
-      );
-
-      window.location.href = `mailto:${councillorEmail}?subject=${subject}&body=${body}`;
-    }
-  </script>
-
-</body>
-</html>
+    <section id="commissions" style="margin-top: 4rem;">
